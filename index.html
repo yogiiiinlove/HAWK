@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TONY HAWK</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="shortcut icon" href="" type="image/x-icon">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100%;
+            height: 100vh;
+        }
+
+        .bg {
+            width: 100%;
+            height: 100%;
+            /* background-color: aqua; */
+            position: absolute;
+            z-index: -1;
+            overflow: hidden;
+        }
+
+        .video {
+            width: 100%;
+            /* background-size: cover; */
+        }
+
+        .MBox {
+            width: 100%;
+            height: 100vh;
+            /* background-color: rgba(0, 0, 0, 0.377); */
+        }
+
+        .NB {
+            width: 100%;
+            height: 100px;
+            background-color: rgba(0, 0, 0, 0.500);
+            border-bottom: 3px solid rgba(245, 245, 245, 0.650);
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .LEFT {
+            width: 50%;
+            height: 100%;
+            /* background-color: aqua; */
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+
+        }
+
+        .LG {
+            width: 19%;
+            height: 100%;
+            /* background-color: blue; */
+
+
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+        }
+
+        .RIGHT {
+            width: 20%;
+            height: 100%;
+            /* background-color: aqua; */
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        .SI {
+            width: 85px;
+            height: 40px;
+            /* background-color: rgba(0, 0, 255, 0.500); */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid blue;
+            border-radius: 50px;
+            cursor: pointer;
+
+        }
+
+        #SPAN {
+            color: antiquewhite;
+            cursor: pointer;
+        }
+
+        #SPAN:hover {
+            color: orange;
+        }
+
+        #SIG {
+            color: antiquewhite;
+            cursor: pointer;
+        }
+
+        .SUB{
+            text-decoration: none;
+        }
+
+        #SIG:hover {
+            width: 85px;
+            height: 40px;
+            color: orange;
+            background-color: rgba(128, 128, 128, 0.400);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid rgb(255, 255, 255);
+            border-radius: 50px;
+        }
+
+        .CONT {
+
+            width: 35%;
+            /* background-color: antiquewhite; */
+            position: absolute;
+            z-index: 2;
+            right: 15%;
+            top: 50%;
+            /* display: flex;
+            align-items: center; */
+        }
+
+        #IMG {
+            width: 90%;
+            display: flex;
+            align-items: center;
+
+        }
+
+        p {
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-size: xx-large;
+            text-align: center;
+            color: antiquewhite;
+
+        }
+
+        .CD {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            font-size: large;
+        }
+
+        .VISIT {
+            width: 110px;
+            height: 40px;
+
+            background-color: orange;
+            border-radius: 50px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            border: 2px solid rgb(255, 255, 255);
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="bg">
+        <video class="video" src="./BG_VD.mp4" autoplay loop muted></video>
+    </div>
+    <div class="MBox">
+
+        <div class="NB">
+            <div class="LEFT">
+                <div class="LG">
+                    <img id="L" src="./LG.jpeg" alt="">
+                </div>
+                <!-- <span id="SPAN">GAMES</span> -->
+                <span id="SPAN">ABOUT<i class="ri-arrow-down-s-fill"></i></span>
+                <span id="SPAN">CAREERS<i class="ri-arrow-down-s-fill"></i></span>
+                <span id="SPAN">SUPPORT<i class="ri-arrow-down-s-fill"></i></span>
+            </div>
+            <section></section>
+            <div class="RIGHT">
+                <span id="SIG"><a class="SUB" href="SUB.html">SIGN IN</a></span>
+                <span id="SIG">LOGIN</span>
+            </div>
+
+        </div>
+
+        <div class="CONT">
+
+            <p>Available on Xbox Series X|S, Xbox One, PlayStation 4 & 5, Steam, Battle.net and Microsoft PC Store.</p>
+            <br>
+            <div class="CD">
+                <div class="PLAY" style="color: rgb(27 247 229 / 90%);">PLAY WITH GAME PASS</div>
+                <div class="VISIT">GET NOW</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
